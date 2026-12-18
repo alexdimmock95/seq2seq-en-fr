@@ -1,0 +1,18 @@
+[
+  {"en":"The small red car is new.","phenomenon":"gender_number","property":"French adjective agreement with the chosen noun, e.g. petite voiture neuve or petit véhicule neuf."},
+  {"en":"The new cars are red.","phenomenon":"gender_number","property":"Plural agreement on noun and applicable adjectives."},
+  {"en":"The children are sleeping.","phenomenon":"subject_verb","property":"Plural subject and finite verb."},
+  {"en":"My brother and sister are leaving.","phenomenon":"subject_verb","property":"Plural verb with coordinated subjects."},
+  {"en":"She does not understand the question.","phenomenon":"negation","property":"Preserve negative scope over understanding."},
+  {"en":"Nobody came yesterday.","phenomenon":"negation","property":"Preserve negative subject and past time."},
+  {"en":"He used to walk to school.","phenomenon":"tense_aspect_modality","property":"Past habitual meaning."},
+  {"en":"They might have forgotten the key.","phenomenon":"tense_aspect_modality","property":"Possibility concerning a past event."},
+  {"en":"Could you please sign this form, sir?","phenomenon":"register","property":"Appropriate polite address; vous is expected in this context."},
+  {"en":"Hey, little brother, can you help me?","phenomenon":"register","property":"Informal familial address is natural; assess context, not a single pronoun."},
+  {"en":"The books that the teacher recommended are missing.","phenomenon":"long_dependency","property":"Main verb agrees with books and relative clause modifies books."},
+  {"en":"The key to the old cabinets is missing.","phenomenon":"long_dependency","property":"Main verb agrees with singular key."},
+  {"en":"She deposited money in the bank.","phenomenon":"lexical_ambiguity","property":"Financial institution sense of bank."},
+  {"en":"They sat on the river bank.","phenomenon":"lexical_ambiguity","property":"River shore sense of bank."},
+  {"en":"He kicked the bucket.","phenomenon":"idiom","property":"Idiomatic death meaning if interpreted figuratively; literal reading is also possible without context."},
+  {"en":"She finally spilled the beans about the surprise party.","phenomenon":"idiom","property":"Revealed the secret, expressed naturally in French."}
+]

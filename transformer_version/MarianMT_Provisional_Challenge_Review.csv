@@ -1,0 +1,17 @@
+id,phenomenon,A_model,B_model,A_rating,B_rating,notes
+0,gender_number,tuned,base,pass,pass,Feminine singular agreement correct in both.
+1,gender_number,tuned,base,pass,pass,Plural agreement correct in both.
+2,subject_verb,base,tuned,pass,pass,Plural verb correct in both.
+3,subject_verb,tuned,base,pass,pass,Plural coordinated subject with valid verb in both.
+4,negation,tuned,base,pass,pass,Negative scope preserved in both.
+5,negation,tuned,base,pass,pass,Negative subject and past time preserved in both.
+6,tense_aspect_modality,tuned,base,pass,uncertain,A clearly conveys walking to school in the past; B has ambiguous location and habitual reading.
+7,tense_aspect_modality,tuned,base,pass,pass,Both preserve past possibility.
+8,register,base,tuned,pass,pass,Both use polite address.
+9,register,tuned,base,fail,pass,A uses vous with little brother; B uses natural informal tu in the given context.
+10,long_dependency,tuned,base,fail,pass,A has missing participle agreement in recommandé and shifts toward disappearance. B preserves the plural main subject and recommendation.
+11,long_dependency,tuned,base,pass,pass,Both preserve singular key and missing meaning; B is somewhat less idiomatic.
+12,lexical_ambiguity,tuned,base,pass,pass,Financial sense preserved in both.
+13,lexical_ambiguity,tuned,base,pass,pass,River shore sense preserved in both.
+14,idiom,tuned,base,uncertain,uncertain,Both use a literal reading. Context is insufficient to require an idiomatic interpretation.
+15,idiom,tuned,base,fail,fail,Both translate the idiom literally and lose the secret-revelation meaning.

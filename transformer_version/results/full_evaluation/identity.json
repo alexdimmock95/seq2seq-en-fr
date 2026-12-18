@@ -1,0 +1,12 @@
+{
+  "test": "6b6b7854184d520eb43cbd06e6aa62fa28b6f501eeadbc5e1db890a8f3c87dca",
+  "base": "5f4232c042044a5d59ec813235b2f170478e23b77fd63512be25c74bf3486863",
+  "tuned": "5d678841242bc2e05047d30fb444fdb8e25f0ae9dffbcef8ef4a583ff5300866",
+  "generation": {
+    "max_length": 64,
+    "num_beams": 4,
+    "do_sample": false
+  },
+  "dtype": "float32",
+  "batch_size": 16
+}

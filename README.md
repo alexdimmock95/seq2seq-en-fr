@@ -1,67 +1,32 @@
 # seq2seq-en-fr
 
-An end-to-end English–French neural machine translation project, 
-built in two stages: first with a custom LSTM encoder-decoder 
-architecture, then rebuilt using a fine-tuned Hugging Face 
-transformer for significantly stronger results.
+English–French neural machine translation with a custom LSTM implementation and a pretrained MarianMT transformer.
 
-The project demonstrates a full machine translation workflow — 
-data preprocessing, model training, evaluation against a baseline, 
-and an interactive Streamlit inference app.
+## Transformer results
 
----
+The corrected experiment fine-tuned `Helsinki-NLP/opus-mt-en-fr` on 36,000 training pairs, with 4,000 validation and 10,000 held-out test pairs. English source groups remain within a single split.
 
-## Results (Transformer)
+| Metric | Base | Fine-tuned | Difference | Paired 95% interval |
+|---|---:|---:|---:|---|
+| BLEU | 51.80 | 54.91 | +3.11 | +2.63 to +3.59 |
+| chrF | 67.53 | 70.44 | +2.91 | +2.57 to +3.28 |
 
-Evaluated on 500 held-out sentences from the Tatoeba corpus:
+The full test supports a quality gain for this trained checkpoint. The intervals use paired sentence-level bootstrap resampling and do not capture training-seed variation. Possible pretraining overlap remains a limitation. The earlier 500-example timing benchmark showed mean generation latency of 99.40 ms for the base and 99.90 ms for the tuned model.
 
-| Metric | Fine-tuned | Base model |
-|--------|-----------|------------|
-| BLEU | 52.11 | 52.44 |
-| chrF | 68.12 | 67.64 |
-| Avg latency (ms) | 210.5 | 133.5 |
+## Project files
 
-The fine-tuned transformer matches the Helsinki-NLP/opus-mt-en-fr 
-base model on BLEU while outperforming it on chrF — the more 
-morphologically sensitive metric. See the transformer README for 
-full evaluation details and example translations.
+- [Transformer README](transformer_version/README.md) — setup, methodology, historical results and limitations
+- [Project summary](transformer_version/MarianMT_Project_Summary.md) — audit and interview notes
+- [Training notebook](transformer_version/MarianMT_Kaggle.ipynb) and [full evaluation notebook](transformer_version/MarianMT_Full_Evaluation.ipynb)
+- [Evaluation outputs](transformer_version/results/full_evaluation/) — metrics, predictions and attribution
+- [Qualitative notes](transformer_version/MarianMT_Qualitative_Notes.md) — provisional review
+- [LSTM version](lstm_version/) — original implementation preserved
 
----
+## Kaggle runs
 
-## Repository Structure
-```
-seq2seq-en-fr/
-├── transformer_version/    # Hugging Face fine-tuned transformer
-│   └── README.md           # Full details, setup and results
-├── lstm_version/           # Custom LSTM encoder-decoder (v1)
-│   └── README.md           # Architecture details and learnings
-└── README.md               # This file
-```
+- [Training](https://www.kaggle.com/code/alexanderdimmock/marianmt-kaggle?scriptVersionId=384741684)
+- [Full held-out evaluation](https://www.kaggle.com/code/alexanderdimmock/marianmt-full-held-out-evaluation?scriptVersionId=384747890)
 
----
+## Stack
 
-## Motivation
-
-This project grew out of a deliberate progression — starting with 
-a hand-built LSTM to understand the mechanics of sequence-to-sequence 
-learning, then moving to a transformer architecture to see the 
-improvement modern pretraining brings. The LSTM version is preserved 
-in this repo as a record of that learning process.
-
----
-
-## Tech Stack
-
-- Python, PyTorch, Hugging Face Transformers
-- Seq2SeqTrainer, AutoTokenizer
-- Streamlit (inference UI)
-- sacrebleu, chrF (evaluation)
-
----
-
-## Versions
-
-- **v1 — LSTM**: Custom encoder-decoder with GRU/LSTM cells, 
-  embedding layers, trained from scratch on Tatoeba pairs
-- **v2 — Transformer**: Fine-tuned Helsinki-NLP/opus-mt-en-fr 
-  on 50,000 sentence pairs, evaluated with BLEU and chrF
+Python, PyTorch, Hugging Face Transformers, Accelerate, Datasets, SacreBLEU and Streamlit. See the transformer README for installation and data requirements.

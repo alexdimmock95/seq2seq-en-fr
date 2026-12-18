@@ -1,0 +1,24 @@
+{
+  "count": 10000,
+  "base": {
+    "bleu": 51.80407852678551,
+    "chrf": 67.5294717509946
+  },
+  "tuned": {
+    "bleu": 54.91118249466865,
+    "chrf": 70.44186087604261
+  },
+  "difference": {
+    "bleu": 3.107103967883141,
+    "chrf": 2.9123891250480085
+  },
+  "mean_generated_tokens": {
+    "base": 10.1429,
+    "tuned": 10.3774
+  },
+  "generation": {
+    "max_length": 64,
+    "num_beams": 4,
+    "do_sample": false
+  }
+}

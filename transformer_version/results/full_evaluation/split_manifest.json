@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "requested_pairs": 50000,
+  "raw_sha256": "f61df08e60a1a1774dfd567c6a5ccaf304233e9c7d586fbaeec75e58b5ad9ab0",
+  "valid_rows": 237838,
+  "malformed_rows": 0,
+  "unique_pairs": 237838,
+  "duplicate_rows": 0,
+  "sources_with_multiple_translations": 45145,
+  "counts": {
+    "train": 36000,
+    "validation": 4000,
+    "test": 10000
+  },
+  "fingerprints": {
+    "train": "f5c7670bc7d3f6fd49c6144c92d50450f0f6efe15984b6ee43008b0b3ebd6762",
+    "validation": "3dac1f5e03b22eaace76f59553c120230bdf867deb1c1a8a2516d7830ce4e62e",
+    "test": "6b6b7854184d520eb43cbd06e6aa62fa28b6f501eeadbc5e1db890a8f3c87dca"
+  }
+}

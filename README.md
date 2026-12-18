@@ -16,7 +16,7 @@ The full test supports a quality gain for this trained checkpoint. The intervals
 ## Project files
 
 - [Transformer README](transformer_version/README.md) — setup, methodology, historical results and limitations
-- [Project summary](transformer_version/MarianMT_Project_Summary.md) — audit and interview notes
+- [Project summary](transformer_version/MarianMT_Project_Summary.md) — experimental methodology and results
 - [Training notebook](transformer_version/MarianMT_Kaggle.ipynb) and [full evaluation notebook](transformer_version/MarianMT_Full_Evaluation.ipynb)
 - [Evaluation outputs](transformer_version/results/full_evaluation/) — metrics, predictions and attribution
 - [Qualitative notes](transformer_version/MarianMT_Qualitative_Notes.md) — provisional review

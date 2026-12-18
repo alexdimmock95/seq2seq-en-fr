@@ -62,15 +62,6 @@ The original experiment reported the following results on 500 examples.
 
 The training sample was unseeded and evaluation independently reconstructed a seeded sample. Independence of the historical test set is unverified. Target padding was included in the loss. Timing lacked controlled warm-up and output-length analysis. These numbers are historical observations and cannot establish a quality or latency effect.
 
-## Interpretation and interview notes
-
-- **Why group sources?** Multiple valid translations of the same input can otherwise appear in both training and evaluation.
-- **Why mask padding?** Padding is a batching artifact. Ignoring it makes loss reflect target tokens.
-- **Why validation loss?** It provides a fixed checkpoint criterion without consulting test results.
-- **Why both metrics?** BLEU measures word n-gram overlap and chrF character overlap. They can disagree, and neither directly measures adequacy.
-- **How to interpret results?** Examine paired intervals, qualitative errors, generated lengths and timing together. A small or uncertain gain may not justify training and maintenance costs.
-- **What remains uncertain?** Pretraining overlap, domain representativeness, reference variation, one training seed and small challenge-set size limit conclusions.
-
 The local CPU smoke test completed two optimizer updates and restored the exported model for inference. See the completed Kaggle results below.
 
 ## Completed Kaggle evaluation
